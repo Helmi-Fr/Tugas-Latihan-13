@@ -9,7 +9,6 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        // 1. Input Data Barang (Stok Awal)
         System.out.println("=== INPUT DATA BARANG ===");
         System.out.print("ID Barang    : ");
         String idBarang = sc.nextLine().trim();
@@ -27,7 +26,6 @@ public class Main {
         simpanBarang(barang);
         System.out.println("Data barang berhasil disimpan!\n");
 
-        // 2. Transaksi Penjualan (Member + Paket Bundling)
         System.out.println("=== TRANSAKSI PENJUALAN ===");
         System.out.print("Kode Member (kosong jika non-member): ");
         String kodeMember = sc.nextLine().trim();
